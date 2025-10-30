@@ -4,7 +4,10 @@ import reviewRoutes from "./routes/reviews.js";
 const app = express();
 app.use(express.json());
 
-// Base route
+app.get("/", (req, res) => {
+  res.send("📚 Advanced Book Review API is running successfully!");
+});
+
 app.use("/api", reviewRoutes);
 
 app.listen(3000, () => {
